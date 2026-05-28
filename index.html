@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <title>ales496 — Pixel Art Portfolio</title>
+    <meta
+      name="description"
+      content="Pixel art portfolio by ales496 — tilesets, spritesheets, backgrounds, and props."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <div class="topbar__brand">
+          <div class="brand__title">ales496</div>
+          <div class="brand__subtitle">Pixel Art Portfolio</div>
+        </div>
+
+        <nav class="topbar__nav" aria-label="Sections">
+          <a class="navlink" href="#tilesets">Tilesets</a>
+          <a class="navlink" href="#spritesheets">Spritesheets</a>
+          <a class="navlink" href="#backgrounds">Backgrounds</a>
+          <a class="navlink" href="#props">Props</a>
+        </nav>
+
+        <div class="topbar__cta" aria-label="Contacts">
+          <a class="btn btn--ghost" href="https://ales496.itch.io" target="_blank" rel="noreferrer">
+            Itch.io
+          </a>
+          <a class="btn btn--ghost" href="https://twitter.com/ales496" target="_blank" rel="noreferrer">
+            Twitter/X
+          </a>
+          <a
+            class="btn btn--ghost"
+            href="https://www.deviantart.com/ales496"
+            target="_blank"
+            rel="noreferrer"
+          >
+            DeviantArt
+          </a>
+          <button class="btn btn--primary" type="button" id="copy-discord" title="Copy Discord username">
+            Copy Discord: ales496
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="container main">
+      <section class="hero" aria-label="Intro">
+        <div class="hero__text">
+          <h1 class="hero__title">Pixel art assets & game graphics</h1>
+          <p class="hero__subtitle">
+            A curated gallery of my tilesets, spritesheets, backgrounds, and props. Click any item to
+            view it fullscreen.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="tilesets" aria-label="Tilesets">
+        <div class="section__header">
+          <h2 class="section__title">Tilesets</h2>
+          <p class="section__subtitle">Environment building blocks and modular tiles.</p>
+        </div>
+        <div class="grid" data-gallery="tilesets"></div>
+      </section>
+
+      <section class="section" id="spritesheets" aria-label="Spritesheets">
+        <div class="section__header">
+          <h2 class="section__title">Spritesheets</h2>
+          <p class="section__subtitle">Characters, enemies, VFX, and animation sheets.</p>
+        </div>
+        <div class="grid" data-gallery="spritesheets"></div>
+      </section>
+
+      <section class="section" id="backgrounds" aria-label="Backgrounds">
+        <div class="section__header">
+          <h2 class="section__title">Backgrounds</h2>
+          <p class="section__subtitle">Scene backgrounds and level backdrops.</p>
+        </div>
+        <div class="grid" data-gallery="backgrounds"></div>
+      </section>
+
+      <section class="section" id="props" aria-label="Props">
+        <div class="section__header">
+          <h2 class="section__title">Props</h2>
+          <p class="section__subtitle">Objects, UI/VFX elements, and small set dressing.</p>
+        </div>
+        <div class="grid" data-gallery="props"></div>
+      </section>
+
+      <footer class="footer">
+        <div class="footer__inner">
+          <div>© <span id="year"></span> ales496</div>
+          <div class="footer__right">
+            <a class="footer__link" href="https://ales496.itch.io" target="_blank" rel="noreferrer">Itch.io</a>
+            <a class="footer__link" href="#main">Back to top</a>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Fullscreen preview">
+      <div class="lightbox__toolbar">
+        <div class="lightbox__title" id="lightbox-title"></div>
+        <div class="lightbox__actions">
+          <a class="btn btn--ghost" id="lightbox-open" target="_blank" rel="noreferrer">Open file</a>
+          <button class="btn btn--primary" type="button" id="lightbox-close">Close</button>
+        </div>
+      </div>
+      <div class="lightbox__stage">
+        <img id="lightbox-img" alt="" />
+      </div>
+    </dialog>
+
+    <script src="./gallery-data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
